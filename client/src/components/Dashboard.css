@@ -1,0 +1,18 @@
+/* Dòng đen dòng trắng */
+.zebra-table tr:nth-child(even) { background-color: #f2f2f2; }
+.zebra-table tr:nth-child(odd) { background-color: #ffffff; }
+
+/* Xoá mềm: Gạch ngang */
+.soft-deleted { text-decoration: line-through; color: #999; }
+
+/* Ẩn description, chỉ hiện khi hover */
+.desc-col {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.desc-col:hover {
+  white-space: normal;
+  overflow: visible;
+}
